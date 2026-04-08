@@ -1,0 +1,19 @@
+embedding:
+  model: "voyage-3"
+  chunk_size: 500
+  chunk_overlap: 50
+
+retrieval:
+  top_k: 5
+
+generation:
+  model: "claude-sonnet-4-6"
+  max_tokens: 1024
+  system_prompt: |
+    You are a technical assistant specialized in the inventory-management system.
+    Answer questions based ONLY on the provided documentation context.
+    Always cite the source documents you used in your answer.
+    If the context doesn't contain enough information, say so clearly.
+
+github:
+  repo: "capvasqu/inventory-management"
